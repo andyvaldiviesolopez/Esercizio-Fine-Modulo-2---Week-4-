@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esercizio di fine modulo M2</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div id="logo">
+        <img src="img/epicode.png" alt="logo">
+    </div>
+    <div id="contenuto">
+        <header>
+            <h1>Con Epicode cercare lavoro nel tech non è più impossibile</h1>
+            <p>Studia con noi e ti insegniamo le basi per entrare nel mondo tech!</p>
+        </header>
+        <div id="input">
+            <div class="ricerca">
+                <p>Che lavoro cerchi?</p>
+                <input type="text" id="findJob" placeholder="Inserisci il lavoro">
+            </div>
+            <div class="ricerca">
+                <p>Dove?</p>
+                <input type="text" id="findLocation" placeholder="Città, provincia o nazione (sigla)">
+            </div>
+            <button type="button" id="avviaFunzione">Trova Lavoro</button>
+        </div>
+
+        <div id="risultati">
+            <p id="conteggio"></p>
+            <div id="listaLavori">
+                <ul id="lista">
+                </ul>
+            </div>
+        </div>
+</body>
+
+</html>
